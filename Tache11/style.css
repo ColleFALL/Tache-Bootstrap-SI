@@ -1,0 +1,128 @@
+ 
+
+.navbar-toggler{
+    background-color: white;
+    /* width: 40px; */
+}
+.navbar-brand{
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 100px;
+    color: white;
+}
+#navbarSupportedContent{
+    font-size: 20px;
+    margin-left: 200px;
+    margin-bottom: 15px; 
+    color: white;
+}
+.navbar a{
+    color: rgb(255, 255, 255);
+}
+.navbar-nav ul li a{
+    color: rgb(20, 20, 20);
+}
+.nav-link a{
+    color: rgb(255, 255, 255);
+}
+.btn {
+    margin-right: 50px;
+    margin-top: 20px;
+    height: 45px;
+    width: 120px;
+    border-radius: 20px;
+    background-color:#00BA94;
+    border: none;
+} 
+
+.container{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 150px;
+}
+h1{
+    font-size: 35px;
+    color: white;
+}
+p{
+    color: #8EA2EE;
+    font-size: 20px;
+}
+.btn a{
+    width: 150px;
+    height: 30px;
+    border-radius: 20px;
+    border: none;
+}
+a{
+    text-decoration: none;
+    color: #8EA2EE;
+    font-size: 15px;
+    font-weight: bold; 
+}
+ span{
+    margin-top: 10px;
+}
+.img-fluid{
+    width: 900px;
+    height: 500px;
+
+}
+/* h2{
+    font-size: 15px;
+    background-color: #8EA2EE;
+    height: 25px;
+    width: 85px;
+    border-radius:20px;
+    margin-left: 350px;
+} */
+/* h3{
+    margin-left: 300px;
+} */
+/* .paragraphe-section2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    
+
+}  */
+.paragraphe1{
+    /* width: 800px; */
+    /* margin-left: 200px; */
+}
+.image-grid{
+    width: 300px;
+    height: 260px;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.25);
+    
+
+}
+h4{
+    font-size: 15px;
+}
+.image-grid:hover{
+    transition: 0.5s ease;
+    transition: box-shadow 0.3s ease;
+     animation: glisse 2s ease-in-out infinite;
+}
+.list-group-item:hover{
+    background-color: rgb(240, 234, 234);
+
+}
+.list-group-item{
+     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.25);
+}
+h6{
+    font-size: 60px;
+    color: gray;
+}
+.titre {
+    font-weight: bold;
+}
+.paragraphe{
+    font-size: 17px;
+}

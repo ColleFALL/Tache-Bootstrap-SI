@@ -1,0 +1,11 @@
+.image-stats{
+    height: 500px;
+    width: 500px;
+    object-fit: cover;
+
+}
+.row{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+}
